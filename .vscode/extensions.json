@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "editorconfig.editorconfig",
+    "dbaeumer.vscode-eslint",
+    "typescriptteam.native-preview",
+    "esbenp.prettier-vscode"
+  ]
+}
